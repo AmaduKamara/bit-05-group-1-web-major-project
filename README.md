@@ -13,5 +13,5 @@ This is the work of the FASL website, designed by Amadu Kamara, Henry Okedun-bit
 - Henry Okedun-bit05 - SEM3
 - Abdulai Kamara-bit05 -SEM3
 - Peter Benson Kargbo-bit05 - SEM3
-- Angie T Summah-bit05 - SEM3
+- Angie T Suma-bit05 - SEM3
 - Ericsson Davies-bit05 - SEM3
